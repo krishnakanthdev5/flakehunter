@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="com.example.FlakyTest" tests="2" failures="1" errors="0" time="0.8">
+    <testcase name="TestRace" classname="com.example.FlakyTest" time="0.3"/>
+    <testcase name="TestRace" classname="com.example.FlakyTest" time="0.5">
+      <failure message="assertion failed: got 1, want 0">
+        expected 0 but got 1
+      </failure>
+    </testcase>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="com.example.FooTest" tests="2" failures="0" errors="0" time="0.5">
+    <testcase name="TestAdd" classname="com.example.FooTest" time="0.1"/>
+    <testcase name="TestSubtract" classname="com.example.FooTest" time="0.4"/>
+  </testsuite>
+</testsuites>
